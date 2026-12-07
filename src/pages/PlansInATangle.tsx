@@ -50,6 +50,15 @@ export const PlansInATangle: React.FC = () => {
                 <Box>Time:</Box>
                 <Box>2 ½ hours if someone reads the rules thoroughly</Box>
                 <Box>3 ½ hours if you skimmed and are trying to figure it out on the fly</Box>
+                <Box>
+                    <iframe
+                        width="560"
+                        height="315"
+                        src="https://www.youtube.com/embed/1-nnMv4lWI4?si=uaA0U64wUiRHyjTK"
+                        title="YouTube video player"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    />
+                </Box>
             </Stack>
         </Grid>
     </Grid>;

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Grid } from '@mui/material';
+import { Grid, List, ListItem } from '@mui/material';
 import {default as FlourishOrFateLogo} from '../images/FlourishOrFateIcon.png';
 import { EmailLink } from '../components/EmailLink';
 
@@ -17,7 +17,11 @@ export const Home: React.FC = () => {
         </Grid>
         <Grid item>
             Welcome to Flourish or Fate Games, a one-person game studio.
-            Currently, the only offering is a Table-Top Role Playing Game called <Link to="/dybbuks-and-dreidels">Dybbuks and Dreidels</Link>, inspired by various elements from Jewish folklore.
+            Currently, there are two offerings:
+            <List>
+                <ListItem>a Storytelling Game called <Link to="/plans-in-a-tangle">Plans in a Tangle</Link>, where there are 3 heist teams striking the same museum</ListItem>
+                <ListItem>a Table-Top Role Playing Game called <Link to="/dybbuks-and-dreidels">Dybbuks and Dreidels</Link>, inspired by various elements from Jewish folklore</ListItem>
+            </List>
             There are <Link to="/upcoming">more in the works</Link>.
             For more inquiries, feel free to reach out to me at <EmailLink />.
         </Grid>
